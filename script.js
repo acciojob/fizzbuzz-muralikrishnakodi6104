@@ -9,7 +9,7 @@ let output = "";
 
 
 if(output%3 == 0){
-	// alert("Fizz" + "\n");
+	 alert("Fizz" + "\n");
 }
 else if(output%5 == 0){
 	alert("Buzz" + "\n");
